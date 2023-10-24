@@ -1,32 +1,32 @@
 # Boxinator User Manual
 ## Table of Contents
 1. Introduction
-    1.1. About Boxinator
-    1.2. Getting Started
-    1.3. Contact Information
+-   1.1. About Boxinator
+-   1.2. Getting Started
+-   1.3. Contact Information
 2. Registration and Account Management
-    2.1. Creating an Account
-    2.2. Logging In
-    2.3. Managing Your Profile
-    2.4. Resetting Password
+-   2.1. Creating an Account
+-   2.2. Logging In
+-   2.3. Managing Your Profile
+-   2.4. Resetting Password
 3. Browsing and Searching
-    3.1. Navigating the Website
+-   3.1. Navigating the Website
 4. Product Listings
-    4.1. Viewing Product Details
-    4.2. Adding Products to Cart
+-   4.1. Viewing Product Details
+-   4.2. Adding Products to Cart
 5. Shopping Cart
-    5.1. Adding and Removing Items
-    5.2. Updating Quantities
-    5.4. Saving Cart for Later
-    5.5. Checking Out
+-   5.1. Adding and Removing Items
+-   5.2. Updating Quantities
+-   5.4. Saving Cart for Later
+-   5.5. Checking Out
 6. Checkout and Payment
-    6.1. Reviewing Your Order
-    6.2. Shipping and Billing Information
-    6.3. Payment Methods
-    6.4. Order Confirmation
+-   6.1. Reviewing Your Order
+-   6.2. Shipping and Billing Information
+-   6.3. Payment Methods
+-   6.4. Order Confirmation
 7. Order History
-    7.1. Viewing Past Orders
-    7.2. Order Status and Tracking
+-   7.1. Viewing Past Orders
+-   7.2. Order Status and Tracking
 ## 1. Introduction
 ### 1.1. About Boxinator
 Provide a brief overview of your webshop, its mission, and what users can expect to find on your platform.
